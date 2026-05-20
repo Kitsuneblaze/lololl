@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ElderHollowSMP</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#050505;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* BACKGROUND */
+body::before{
+    content:"";
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:
+    radial-gradient(circle at top, rgba(122,44,255,0.25), transparent 60%),
+    radial-gradient(circle at bottom, rgba(80,0,180,0.15), transparent 60%);
+    z-index:-1;
+}
+
+/* NAVBAR */
+.navbar{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:rgba(0,0,0,0.85);
+    border-bottom:1px solid rgba(122,44,255,0.2);
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+.logo{
+    color:#7a2cff;
+    font-size:24px;
+    font-weight:bold;
+    text-shadow:0 0 15px rgba(122,44,255,0.5);
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:0.2s;
+    font-size:14px;
+}
+
+.nav-links a:hover{
+    color:#7a2cff;
+}
+
+/* HERO */
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+.hero-box{
+    width:100%;
+    max-width:1200px;
+    padding:100px 40px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.04);
+    border:1px solid rgba(122,44,255,0.2);
+    backdrop-filter:blur(8px);
+}
+
+.hero h1{
+    font-size:75px;
+    margin-bottom:20px;
+    text-shadow:0 0 25px rgba(122,44,255,0.5);
+}
+
+.hero p{
+    color:#bdbdbd;
+    font-size:20px;
+}
+
+/* BUTTONS */
+.buttons{
+    margin-top:35px;
+}
+
+.button{
+    display:inline-block;
+    padding:14px 28px;
+    margin:10px;
+    border-radius:12px;
+    background:#7a2cff;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.2s;
+}
+
+.button:hover{
+    transform:translateY(-3px);
+    background:#5f1fe0;
+    box-shadow:0 0 20px rgba(122,44,255,0.5);
+}
+
+/* SECTION */
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:80px 20px;
+}
+
+section h2{
+    font-size:40px;
+    margin-bottom:25px;
+    color:white;
+}
+
+/* CARDS */
+.card-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,0.04);
+    border:1px solid rgba(122,44,255,0.2);
+    border-radius:18px;
+    padding:25px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    border-color:#7a2cff;
+}
+
+.card h3{
+    color:#7a2cff;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#c9c9c9;
+    margin-top:8px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:40px;
+    color:#666;
+    border-top:1px solid rgba(122,44,255,0.15);
+    margin-top:50px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <div class="logo">
+        🌌 ElderHollowSMP
+    </div>
+
+    <div class="nav-links">
+        <a href="index.html">HOME</a>
+        <a href="shop.html">SHOP</a>
+        <a href="index.html#rules">RULES</a>
+        <a href="checkout.html">CHECKOUT</a>
+        <a href="https://discord.gg/ePgsc9BQ" target="_blank">DISCORD</a>
+    </div>
+
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+    <div class="hero-box">
+
+        <h1>ELDERHOLLOWSMP</h1>
+
+        <p>
+            A dark semi-vanilla world forged for legends.
+        </p>
+
+        <div class="buttons">
+            <a class="button" href="shop.html">🛒 SHOP</a>
+            <a class="button" href="https://discord.gg/ePgsc9BQ" target="_blank">
+                💬 DISCORD
+            </a>
+        </div>
+
+    </div>
+</header>
+
+<!-- RULES -->
+<section id="rules">
+
+    <h2>📜 Server Rules</h2>
+
+    <div class="card-grid">
+
+        <div class="card">
+            <h3>⚠️ Core Rules</h3>
+            <p>• No cheating</p>
+            <p>• No exploiting bugs</p>
+            <p>• Respect all players</p>
+            <p>• No toxicity</p>
+            <p>• No racism</p>
+        </div>
+
+        <div class="card">
+            <h3>🎮 Gameplay</h3>
+            <p>• Fair PvP only</p>
+            <p>• No macros</p>
+            <p>• No spawn abuse</p>
+            <p>• Keep survival balanced</p>
+        </div>
+
+        <div class="card">
+            <h3>🏗️ Building</h3>
+            <p>• No lag machines</p>
+            <p>• Respect player builds</p>
+            <p>• No offensive structures</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+
+    <h2>⚔️ Features</h2>
+
+    <div class="card-grid">
+
+        <div class="card">
+            <h3>🌍 Survival 🌍</h3>
+            <p>Semi-Vanilla SMP experience.</p>
+        </div>
+
+        <div class="card">
+            <h3>👑 custom 👑</h3>
+            <p>Custom armor and item</p>
+        </div>
+
+        <div class="card">
+            <h3>💰 Economy 💰</h3>
+            <p>Coins and progression system.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- STAFF -->
+<section>
+
+    <h2>👑 Staff</h2>
+
+    <div class="card-grid">
+
+        <div class="card">
+            <h3>👑 Owner</h3>
+            <p>KitsuneBlaze</p>
+        </div>
+
+        <div class="card">
+            <h3>💻 Developer</h3>
+            <p>RulyScreecher</p>
+        </div>
+
+        <div class="card">
+            <h3>🛡️ Manager</h3>
+            <p>White_DragonYT</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 ElderHollowSMP • All rights reserved
+</footer>
+
+</body>
+</html>

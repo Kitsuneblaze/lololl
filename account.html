@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Account - ElderHollowSMP</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #000;
+    color: white;
+    text-align: center;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at top, rgba(122,44,255,0.3), transparent 60%);
+    z-index: -1;
+}
+
+/* BOX */
+.box {
+    margin: 100px auto;
+    width: 320px;
+    padding: 25px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(122,44,255,0.3);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+h1 {
+    color: #7a2cff;
+}
+
+input {
+    width: 90%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    background: #7a2cff;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #5a1fd6;
+}
+
+#status {
+    margin-top: 10px;
+    color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<h1>👤 ElderHollow Account</h1>
+
+<div class="box">
+
+    <input id="username" placeholder="Minecraft Username">
+
+    <button onclick="login()">Create / Login</button>
+
+    <p id="status"></p>
+
+</div>
+
+<script>
+function login() {
+    const username = document.getElementById("username").value;
+
+    if (!username) {
+        document.getElementById("status").innerText = "❌ Enter username";
+        return;
+    }
+
+    const account = {
+        username: username,
+        money: 5000 // ElHollow de base
+    };
+
+    localStorage.setItem("eh_account", JSON.stringify(account));
+
+    document.getElementById("status").innerText =
+        "✅ Logged in as " + username;
+}
+</script>
+
+</body>
+</html>
